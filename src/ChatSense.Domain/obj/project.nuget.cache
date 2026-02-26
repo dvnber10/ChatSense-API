@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Sk6INPNSsBg=",
+  "success": true,
+  "projectFilePath": "/home/dvn/Documents/Development/C# .Net/ChatSense/src/ChatSense.Domain/ChatSense.Domain.csproj",
+  "expectedPackageFiles": [
+    "/home/dvn/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.3/microsoft.aspnetcore.app.ref.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

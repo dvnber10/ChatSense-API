@@ -1,0 +1,11 @@
+/home/dvn/Documents/Development/C# .Net/ChatSense/src/ChatSense.Domain/bin/Debug/net10.0/ChatSense.Domain.deps.json
+/home/dvn/Documents/Development/C# .Net/ChatSense/src/ChatSense.Domain/bin/Debug/net10.0/ChatSense.Domain.dll
+/home/dvn/Documents/Development/C# .Net/ChatSense/src/ChatSense.Domain/bin/Debug/net10.0/ChatSense.Domain.pdb
+/home/dvn/Documents/Development/C# .Net/ChatSense/src/ChatSense.Domain/obj/Debug/net10.0/ChatSense.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/dvn/Documents/Development/C# .Net/ChatSense/src/ChatSense.Domain/obj/Debug/net10.0/ChatSense.Domain.AssemblyInfoInputs.cache
+/home/dvn/Documents/Development/C# .Net/ChatSense/src/ChatSense.Domain/obj/Debug/net10.0/ChatSense.Domain.AssemblyInfo.cs
+/home/dvn/Documents/Development/C# .Net/ChatSense/src/ChatSense.Domain/obj/Debug/net10.0/ChatSense.Domain.csproj.CoreCompileInputs.cache
+/home/dvn/Documents/Development/C# .Net/ChatSense/src/ChatSense.Domain/obj/Debug/net10.0/ChatSense.Domain.dll
+/home/dvn/Documents/Development/C# .Net/ChatSense/src/ChatSense.Domain/obj/Debug/net10.0/refint/ChatSense.Domain.dll
+/home/dvn/Documents/Development/C# .Net/ChatSense/src/ChatSense.Domain/obj/Debug/net10.0/ChatSense.Domain.pdb
+/home/dvn/Documents/Development/C# .Net/ChatSense/src/ChatSense.Domain/obj/Debug/net10.0/ref/ChatSense.Domain.dll
